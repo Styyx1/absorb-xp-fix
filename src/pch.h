@@ -4,6 +4,9 @@
 #include <SKSE/SKSE.h>
 
 #include <styyx-utils.h>
+#include <REX/REX/TOML.h>
+#include <st-fui.h>
+#include <st-hooks.h>
 
 using namespace StyyxUtil;
 using namespace std::literals;
@@ -35,3 +38,13 @@ namespace logs = SKSE::log;
 #endif
 
 #define DLLEXPORT __declspec(dllexport)
+
+namespace ABFI
+{
+
+inline constexpr auto TOML_D = "Data/SKSE/Plugins/absorb-fix.toml";
+inline constexpr auto TOML_C = "Data/SKSE/Plugins/absorb-fix_custom.toml";
+
+inline constexpr float DEF_XPMODI = 10.0f;
+
+} // namespace ABFI

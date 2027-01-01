@@ -3,10 +3,13 @@
 
 #include <SKSE/SKSE.h>
 
-#include <styyx-utils.h>
 #include <REX/REX/TOML.h>
 #include <st-fui.h>
 #include <st-hooks.h>
+#include <styyx-utils.h>
+
+#include "RE/E/EffectSetting.h"
+#include "RE/M/MagicSystem.h"
 
 using namespace StyyxUtil;
 using namespace std::literals;
@@ -46,5 +49,9 @@ inline constexpr auto TOML_D = "Data/SKSE/Plugins/absorb-fix.toml";
 inline constexpr auto TOML_C = "Data/SKSE/Plugins/absorb-fix_custom.toml";
 
 inline constexpr float DEF_XPMODI = 10.0f;
+inline constexpr auto kAbsorb     = RE::EffectSetting::Archetype::kAbsorb;
+inline constexpr auto kFF         = RE::MagicSystem::CastingType::kFireAndForget;
+inline constexpr auto kNone       = RE::ActorValue::kNone;
+
 
 } // namespace ABFI
